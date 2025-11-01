@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <div class="products">
+    <div class="products__add products__card">
+      <img src="../images/add.svg" alt="Add" class="add_image">
+      <div class="form_field">
+        <form class="add_form">
+          <label for="image-path">Путь до изображения</label>
+          <input type="text" class="form__image-path text-field" id="image-path" required>
+          <label for="rating">Оценка</label>
+          <input type="text" class="form__rating text-field" id="rating" required>
+          <label for="value">Ккал.</label>
+          <input type="text" class="form__value text-field" id="value" required>
+          <label for="name">Название</label>
+          <input type="text" class="form__name text-field" id="name" required>
+          <label for="rating">Цена</label>
+          <input type="cost" class="form__cost text-field" id="cost" required>
+          <div class="button-block">
+            <button class="form__button">Отправить</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="modal">
+        <div class="modal__title">Вы точно хотите удалить данный элемент?</div>
+        <div class="modal__buttons">
+          <button id="yes" class="modal__button">Да</button>
+          <button id="no" class="modal__button">Нет</button>
+        </div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
